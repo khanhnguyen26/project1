@@ -1,0 +1,421 @@
+
+
+2025-10-23T11:01:28.6513385Z | Register failed | User:sdfghh | PasswordLen:7 | PasswordConfirmLen:7 | PasswordMasked:1*****7 | PasswordConfirmMasked:1*****7
+PasswordConfirm: Mật khẩu xác nhận không khớp
+--- Raw Request.Form ---
+__RequestVerificationToken=Rx02POF3Tr_Q0rRCEJovOiLiGVaSjdfbUcSd-poISnURZHIBXoCLY5jrzFIAUy_nz9PouHhiCbURiWfbRK2O_JeK7rIafbfdZGdt7f1trOo1
+Role=Khách Hàng
+Name=asdfds
+UserName=sdfghh
+Password=1234567
+PasswordConfirm=1234567
+Email=asdfgf@gmail.com
+Address=22 HN
+Phone=0987654321
+
+2025-10-23T11:35:43.7844627Z | Register failed | User:sdfghh | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:1****6 | PasswordConfirmMasked:1****6
+PasswordConfirm: Mật khẩu xác nhận không khớp
+--- Raw Request.Form ---
+__RequestVerificationToken=QJpBGdlOMBzMQrrvBlFJusLXlfzuX7s35sEsTgCaQdlucQh3YMTXH97Y50y7zJWqJhbgvp8ASxoaquStRPkgJTQ1aUXdXTXr0tyVuXCiSEg1
+Role=Khách Hàng
+Name=sdfgfd
+UserName=sdfghh
+Password=123456
+PasswordConfirm=123456
+Email=asdfgf@gmail.com
+Address=22 HN
+Phone=0987654321
+
+2025-10-23T11:38:06.7967453Z | Register failed | User:fghdd | PasswordLen:7 | PasswordConfirmLen:7 | PasswordMasked:1*****7 | PasswordConfirmMasked:1*****7
+PasswordConfirm: Mật khẩu xác nhận không khớp
+--- Raw Request.Form ---
+__RequestVerificationToken=TlZerWNNgkIOWHBChL0ltUOTCwCF44p6T_tKYVFZOh0_0evkgc7NMVwgzkHpbH0KWPjFGxwan03inlbWYuLFYEzjYCQQAeMrgEgNfIc7jcw1
+Role=Khách Hàng
+Name=sdfgbh
+UserName=fghdd
+Password=1234567
+PasswordConfirm=1234567
+Email=asdfgf@gmail.com
+Address=22 hnw
+Phone=09854323
+
+2025-10-23T11:39:38.9666997Z | Register failed | User:fghdd | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:1****6 | PasswordConfirmMasked:1****6
+PasswordConfirm: Mật khẩu xác nhận không khớp
+--- Raw Request.Form ---
+__RequestVerificationToken=OfqINjaKJIHrxOnv_DPiYW1BjkENUQAW8S3jBuwfNA3cbXnnNTlJxrk5F7ncFknYXjEFJEFUk0wxieWkCYJnrQDBhGW-aahDLoH8jclCydY1
+Role=Khách Hàng
+Name=sdfgbh
+UserName=fghdd
+Password=123456
+PasswordConfirm=123456
+Email=asdfgf@gmail.com
+Address=22 hnw
+Phone=09854323
+
+2025-10-23T12:07:27.2278655Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=BglOZTII0WbQtXzKDjGY2EB84BjHhTEwAhgeMA606DpFUYain67S_WRxs5O6CWB6oL5YkieaRiGq3cDszjWaEIu_HZabwPz2EayHhtQzxRU1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:09:25.0048608Z | Register failed | User:newuser18 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Phone: The field Phone must be a string with a maximum length of 12.
+--- Raw Request.Form ---
+__RequestVerificationToken=dIhmBLscQxnlzRHmo3O8rZWa8gIqDLl5-9nU7ZNKf0cJxVTZf8AmkY1YD1boNqcDRBEObTQWsLOP6zzbibT-ba-np3iRtB0if0vqs9Alpzo1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-23T12:42:37.5750545Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=yDuzAa4_N6OaP97E_-DT-S2HvAZSzo5htNpJg0ZS7E9ND71J_oau3txkrz5-SPM1gNb5kCxyy1n_ATQC7OsyL4dNYCo06z0P2OlP3TcwuJU1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:56:47.0501563Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=Tt7nphXkV3xkIQaq0q8hnNG4DaJQYdoCEFR5YtZ3m4QWuq_BXs_zgRFGxzG7WGlmoKXfJHjapmxiMlkmQajBgVKVtrMGeBwa9uTa3jzkjvU1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T14:02:46.1159041Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=cb6VFLzCES7PXtbESNVZVepk4Jw1_fQhI0z0s4qgmSS12tqcnY3DWPfu5nApSO79Un1JuwJHXbkD9JnzD_kq8_iRE7iaq4E5Lh8nEkefzqM1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T14:49:40.0321852Z | Register failed | User:newuser15 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Name: The field Tên khách hàng must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=kqfTT9rqRr_H6P5wjJ3FuKge8gFNKdd4oJnFc-8ZjdzUiZg54vEFQWdrs0yeUlCNQ5dorn9XLNxdbJRDsYwgX73zFDVqQgBvgan7wSabzMM1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-23T14:50:05.6589623Z | Register failed | User:newuser17 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Email: The field Email must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=pTllWlvp6gedKsdJQKnkkZpYRcGd89ZHSZgdyO4qSgByTfYfTAl-JD36Cu-ttJbsbUdm_i8cK2SiR2pQjVt2XFtXSlzow8zRrAba4fnf2fM1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-23T14:50:08.2396448Z | Register failed | User:newuser18 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Phone: The field Phone must be a string with a maximum length of 12.
+--- Raw Request.Form ---
+__RequestVerificationToken=4hrF6EcsXHTcbqvDRHi3HRdr5kwn_TeCXE5ODkDVlqtTOVk7aiBdLdWZpjjHhx7ezS4Er1yAC_jQ2utvJ_rDW2BL8ROMmJ1CXpX0HN6T4j81
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-23T15:12:14.4071719Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=RQrbtyj_ryivzDR3ZUvMOs5GlZxT0xQJR62dnQWsiOP8pTPuqXd_I3X7yObNGxkvoieE4JIvDCFXkud1t6Wm4W8dfKL0bImOvMuIKJ60oGE1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T20:19:28.5944750Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=YXazOQ2Oh2aEfpfHvu25HE6WjGfl-wa0d0E-N_NccvMNzftr0d5D56R6AtLVPQ9qJw5Mzt_TAWP0SJYZsIqCn43n8B8Fo0-GaTva-oF4P5c1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T20:35:11.2317173Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=aytFrHOWSPl_uyQcmWaxx5uqgLqWc1nq1oAPCS36zF0J3kEdNSI01X4Ak3PbVqfh4OHRsrZTQbsox6ibERQAbCYFTyTso68EZvwAi4Fbzto1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:17:30.5397110Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=_6wmDFsNOJoRy29GtCTbxq2GKO_-r6vZcKeDQBzaits6HwLIX7EWr4sbjGmK8bjM3gQ6Lmr4y8asExbJW4vVAgO1-ykJs-aGtVNlGg4859o1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:51:03.1999557Z | Register failed | User:newuser15 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Name: The field Tên khách hàng must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=dsemQWkTV1gwWKX89RC-JaNMrLsKIHz28492enEHpzDIJKLsGsjAhpDgwIKaeMe4_aDtUlEcQLClz7ReaPVAw0utP3Q2Ma8ZXwonokMcA401
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-25T21:52:07.9422869Z | Register failed | User:newuser17 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Email: The field Email must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=6bKjH-yH0RWWp2A1oSFdrAHUcfyXPZrjhP60HIbzjpZddUxWGBqBfHOc0BESmMvw5c83cBHIeeGKphdDAMeWx46BC_2Yly9TnEpy3NnbpeQ1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-25T21:53:10.5965490Z | Register failed | User:newuser18 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Phone: The field Phone must be a string with a maximum length of 12.
+--- Raw Request.Form ---
+__RequestVerificationToken=hgcMnuqkdkijab7JNDOBZxAtpTStlZlBRCiUxu4hodZ07wq4YBDAJ0-wDbaNShFl4AXYSPceqCy8ljallgTIQGbHAgBPuyi117dDlkdGhls1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-25T22:33:59.7417971Z | Register failed | User:newuser01 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+UserName: Tài khoản đã tồn tại!
+Email: Email đã tồn tại!
+: Tài khoản đã tồn tại!
+: Email đã tồn tại!
+--- Raw Request.Form ---
+__RequestVerificationToken=0EeSsaAzIzbdM3cdBIjYZNR1wfJ4jx6NtKXHeh1C9gGdfr9F6RN6UpUWyF0qquJ84ZlNhDAW3R8fzw1LWnDLzJUlRAi-RCo0MLdbZ1Z2qlM1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T23:00:05.6698718Z | Register failed | User:newuser15 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Name: The field Tên khách hàng must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=W12E6xbS7cHK90q_Hrz7KlW6-p5UY5hCBcNjyEzY2mPXPBmXDdPyTOlUsgtbvru_I8FtOdexdr5lIqPoYw2E3GaIthwVrfbO4QEJoHynv2Q1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-25T23:01:11.0568829Z | Register failed | User:newuser17 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Email: The field Email must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=XTCDfQYzVAW8AxWGX14LBVMbLK8MiMM3OqZBLqyAgZjvNLXFRODdNaSAJfr9QefOw9KoEr0p8Io_FKXRxdUgH1Bk34BwqTR02dJcutXzrrE1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-25T23:02:13.7114466Z | Register failed | User:newuser18 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Phone: The field Phone must be a string with a maximum length of 12.
+--- Raw Request.Form ---
+__RequestVerificationToken=rEWzPU0xbV8t6dc1UX9Nt4NA1YZiMdPzfdju6Z6LPhLCVMR-KmeiycnFtjfuj6weX5iueSWXUnrkWJKoOLAngarIH1rZggNV6qEqouYb5dw1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-26T00:17:57.5793836Z | Register failed | User:newuser15 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Name: The field Tên khách hàng must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=TdK6SK-wuCvspaa0-k7bQi5dh11hNY46BT7gdQNu_Jei4vzXnYAmvaHv1LS1QLDBkyxAfAZYShMSwABv9YeRh5ujhyGu2DQWssmHF96IDmw1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-26T00:18:22.7397012Z | Register failed | User:newuser17 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Email: The field Email must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=z_Gy7HJW8r7bS_WPSxDmFHpVSeyKVs997jw6-ZTLb7k08hztTm6tSiAffXIYCFmkQgzCt1mfW49WdEoMPK0dTaNWTsPw2GaOmT2dWRxAfmo1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-26T00:18:45.2607108Z | Register failed | User:newuser18 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Phone: The field Phone must be a string with a maximum length of 12.
+--- Raw Request.Form ---
+__RequestVerificationToken=5-UgiF4xx9pdrWLXGGzZItPeCJAPKCMJoz7vm3c6atNycyV9hWYJJpC2Ywbg1AaK_kSPMQ98bIdm37mfi_KkER1DDKhMh4u3jFfsfQNcWK01
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-26T00:34:18.0607972Z | Register failed | User:newuser15 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Name: The field Tên khách hàng must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=rIbzeQb-EkBbK5fBq80L-zrlsJC_TH7bSLE0xVCbS8BOh13mauuWGJaxIHtawcqHT4C6WhmpbVosUaMg2nZ7mmtSAr7_kpVyY0biO0l17ZA1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-26T00:34:43.5059383Z | Register failed | User:newuser17 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Email: The field Email must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=_hlq76ff1BC3wyBjttAs__B2dviNA1ru065yagfILe8S_ojIxgrQ59uBgIrtV6ExFMXmij4Q355IHXvEw3FFoSQmimTGotQhPB2l2z7YlCQ1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-26T00:35:06.4778889Z | Register failed | User:newuser18 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Phone: The field Phone must be a string with a maximum length of 12.
+--- Raw Request.Form ---
+__RequestVerificationToken=5-P7rMNcczN5hVoXBEcPeO8bRMn7VdkWNUhlUqrq_UwluyHYENYLVkrJaEg2DLQJP6nFFNwudlI5kkwj4uuYs3RQYg-RbcQa3MroFUdu26I1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-26T00:49:00.0104043Z | Register failed | User:newuser15 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Name: The field Tên khách hàng must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=Yy5Eqj0isxEYnEi9BLLOrUFvpiD8zhWZSOEU7mZL375ZC8KbO8A0iShIp3RPfLXdS9ESdeGQxtLYz5p-dNYrjSbBLt5jUMWf6rNBrBEVj2w1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-26T00:49:24.7394804Z | Register failed | User:newuser17 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Email: The field Email must be a string with a maximum length of 100.
+--- Raw Request.Form ---
+__RequestVerificationToken=Qcx8OC5NoMIlQ_ELXHsrJHKRCbVaAoJaNk5Tq6Kw-x61Ofm0Dl9fxL0xpw-AP5viOvlG_8eWihf05Zyulr9UyMKRW3XNRzLUNiHYSZvX0po1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-26T00:49:47.0587999Z | Register failed | User:newuser18 | PasswordLen:6 | PasswordConfirmLen:6 | PasswordMasked:A****2 | PasswordConfirmMasked:A****2
+Phone: The field Phone must be a string with a maximum length of 12.
+--- Raw Request.Form ---
+__RequestVerificationToken=0bj2ssaKUF_FuGZvh8jQRS57rgl-V4ieyqDaBMQhZejVWTFzzYwMxP-wjvotsfSv7dy3izVvLmLxjxvNwBSaO655F7rroJRKxLiSgiL0xAw1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+

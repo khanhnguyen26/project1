@@ -1,0 +1,29 @@
+@{
+    double TongSoLuong = ViewBag.TongSoLuong;
+    decimal TongTien = ViewBag.TongTien;
+}
+
+<div id="cart-summary">
+    <div class="cart-info">
+        <i class="fa fa-shopping-cart"></i>
+        <span class="cart-count">@TongSoLuong</span>
+        <span class="cart-amount">@String.Format("{0:N0}đ", TongTien)</span>
+    </div>
+    @if (TongSoLuong > 0)
+    {
+        <a href="@Url.Action("XemGioHang", "Cart")" class="btn btn-view-cart">Xem giỏ hàng</a>
+    }
+</div>
+
+<script>
+// Cập nhật giỏ hàng không làm mới trang
+function updateCart(data) {
+    if (data.success) {
+        $("#cart-summary").html(data.cartHtml);
+        // Hiển thị thông báo thành công
+        toastr.success("Đã thêm sản phẩm vào giỏ hàng");
+    } else {
+        toastr.error(data.message);
+    }
+}
+</script>

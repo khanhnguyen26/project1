@@ -1,0 +1,111 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ninh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|d:\\ninh\\cosmeticsstore\\areas\\admin\\controllers\\authenadminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|solutionrelative:cosmeticsstore\\areas\\admin\\controllers\\authenadminscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|d:\\ninh\\cosmeticsstore\\areas\\admin\\controllers\\producttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|solutionrelative:cosmeticsstore\\areas\\admin\\controllers\\producttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|d:\\ninh\\cosmeticsstore\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|solutionrelative:cosmeticsstore\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|d:\\ninh\\cosmeticsstore\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|solutionrelative:cosmeticsstore\\controllers\\postcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|d:\\ninh\\cosmeticsstore\\views\\authensites\\editaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|solutionrelative:cosmeticsstore\\views\\authensites\\editaccount.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 366,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthenAdminsController.cs",
+              "DocumentMoniker": "D:\\ninh\\CosmeticsStore\\Areas\\Admin\\Controllers\\AuthenAdminsController.cs",
+              "RelativeDocumentMoniker": "CosmeticsStore\\Areas\\Admin\\Controllers\\AuthenAdminsController.cs",
+              "ToolTip": "D:\\ninh\\CosmeticsStore\\Areas\\Admin\\Controllers\\AuthenAdminsController.cs",
+              "RelativeToolTip": "CosmeticsStore\\Areas\\Admin\\Controllers\\AuthenAdminsController.cs",
+              "ViewState": "AgIAABYAAAAAAAAAAAAAACIAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T02:47:51.907Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ProductTypesController.cs",
+              "DocumentMoniker": "D:\\ninh\\CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "RelativeDocumentMoniker": "CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "ToolTip": "D:\\ninh\\CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "RelativeToolTip": "CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAAAH4AAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:37:08.885Z",
+              "EditorCaption": ""
+            }
+          ]
+        },
+        {
+          "DockedHeight": 34,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "D:\\ninh\\CosmeticsStore\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "CosmeticsStore\\Controllers\\ProductController.cs",
+              "ToolTip": "D:\\ninh\\CosmeticsStore\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "CosmeticsStore\\Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T02:47:20.374Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "PostController.cs",
+              "DocumentMoniker": "D:\\ninh\\CosmeticsStore\\Controllers\\PostController.cs",
+              "RelativeDocumentMoniker": "CosmeticsStore\\Controllers\\PostController.cs",
+              "ToolTip": "D:\\ninh\\CosmeticsStore\\Controllers\\PostController.cs",
+              "RelativeToolTip": "CosmeticsStore\\Controllers\\PostController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAKBvwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T02:47:06.191Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "EditAccount.cshtml",
+              "DocumentMoniker": "D:\\ninh\\CosmeticsStore\\Views\\AuthenSites\\EditAccount.cshtml",
+              "RelativeDocumentMoniker": "CosmeticsStore\\Views\\AuthenSites\\EditAccount.cshtml",
+              "ToolTip": "D:\\ninh\\CosmeticsStore\\Views\\AuthenSites\\EditAccount.cshtml",
+              "RelativeToolTip": "CosmeticsStore\\Views\\AuthenSites\\EditAccount.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-10-26T02:46:38.748Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

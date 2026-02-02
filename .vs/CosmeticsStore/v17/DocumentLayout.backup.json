@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ninh\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|d:\\ninh\\cosmeticsstore\\areas\\admin\\controllers\\producttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{E62D95BF-4BB9-4AA7-8BF4-7964557C81B9}|CosmeticsStore\\CosmeticsStore.csproj|solutionrelative:cosmeticsstore\\areas\\admin\\controllers\\producttypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ProductTypesController.cs",
+              "DocumentMoniker": "D:\\ninh\\CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "RelativeDocumentMoniker": "CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "ToolTip": "D:\\ninh\\CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "RelativeToolTip": "CosmeticsStore\\Areas\\Admin\\Controllers\\ProductTypesController.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-10-26T01:37:08.885Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

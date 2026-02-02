@@ -1,0 +1,1856 @@
+
+
+2025-10-23T11:38:06.7177832Z | Early Register entry point
+__RequestVerificationToken=TlZerWNNgkIOWHBChL0ltUOTCwCF44p6T_tKYVFZOh0_0evkgc7NMVwgzkHpbH0KWPjFGxwan03inlbWYuLFYEzjYCQQAeMrgEgNfIc7jcw1
+Role=Khách Hàng
+Name=sdfgbh
+UserName=fghdd
+Password=1234567
+PasswordConfirm=1234567
+Email=asdfgf@gmail.com
+Address=22 hnw
+Phone=09854323
+
+2025-10-23T11:38:06.7177832Z | NormalizedPasswords | User:fghdd
+NormPassword=1234567
+NormPasswordConfirm=1234567
+
+2025-10-23T11:39:38.9235147Z | Early Register entry point
+__RequestVerificationToken=OfqINjaKJIHrxOnv_DPiYW1BjkENUQAW8S3jBuwfNA3cbXnnNTlJxrk5F7ncFknYXjEFJEFUk0wxieWkCYJnrQDBhGW-aahDLoH8jclCydY1
+Role=Khách Hàng
+Name=sdfgbh
+UserName=fghdd
+Password=123456
+PasswordConfirm=123456
+Email=asdfgf@gmail.com
+Address=22 hnw
+Phone=09854323
+
+2025-10-23T11:39:38.9235147Z | NormalizedPasswords | User:fghdd
+NormPassword=123456
+NormPasswordConfirm=123456
+
+2025-10-23T11:40:28.7106673Z | Early Register entry point
+__RequestVerificationToken=2IFlN_KUFMhogPygWIh8OtQoEfiwa3sP4xphEbLUDIV2uC2a-3Hc165a3aFk0Oy6IGJ0EzunQr_dJvW7JcsqxOYPbzwj7Hw6-PSjnszgSPo1
+Role=Khách Hàng
+Name=asdfg
+UserName=sdfghh
+Password=123456
+PasswordConfirm=123456
+Email=asdfgf@gmail.com
+Address=22 hn
+Phone=09854323
+
+2025-10-23T11:40:28.7116680Z | Early password check
+RawPassword=123456
+RawPasswordConfirm=123456
+
+2025-10-23T11:40:28.7131327Z | NormalizedPasswords | User:sdfghh
+NormPassword=123456
+NormPasswordConfirm=123456
+
+2025-10-23T11:41:53.5882351Z | Early Register entry point
+__RequestVerificationToken=c3GuMvrm9Z_WZal2z9NgsjMM5jdmZipOc3lM8N7O9TD5f33fcY49_bDJoxk7rtwQU8MNE9tE4JVe2FJ9cVe6aT3QdHUX_8ARtsJwV5lhS8U1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T11:41:53.5892444Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T11:41:53.5902482Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:07:27.1521962Z | Early Register entry point
+__RequestVerificationToken=BglOZTII0WbQtXzKDjGY2EB84BjHhTEwAhgeMA606DpFUYain67S_WRxs5O6CWB6oL5YkieaRiGq3cDszjWaEIu_HZabwPz2EayHhtQzxRU1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:07:27.1532144Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:07:27.1546426Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:09:24.9457378Z | Early Register entry point
+__RequestVerificationToken=dIhmBLscQxnlzRHmo3O8rZWa8gIqDLl5-9nU7ZNKf0cJxVTZf8AmkY1YD1boNqcDRBEObTQWsLOP6zzbibT-ba-np3iRtB0if0vqs9Alpzo1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-23T12:09:24.9478577Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:09:24.9488597Z | NormalizedPasswords | User:newuser18
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:09:27.7817111Z | Early Register entry point
+__RequestVerificationToken=zCAPvSysl_0fDjtrMQA5Zp3O5pM41SdLngXDDEA9KCH4saAMnvacRp0_WgQJ_tQwdYpg2ymkEocvEu86l5zPYLf9gRP5qb-U2I-x6j41VXY1
+Role=Khách Hàng
+Name=Valid Anti Missing
+UserName=newuser19
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser19@example.com
+Address=Địa chỉ
+Phone=0909000019
+
+2025-10-23T12:09:27.7817111Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:09:27.7827264Z | NormalizedPasswords | User:newuser19
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:09:51.0595341Z | Early Register entry point
+__RequestVerificationToken=hL5uG0ngQMpQzo_j5jzgmqZptoSpF7knvZqhArBTgC1EAFvxcGvtpkb6gY_7kTYM-fXoQeQ1QKPNfYJqh_LSlfk54YXGq9naQnN6Qd2NIXk1
+Role=Khách Hàng
+Name=Phone Alpha
+UserName=newuser20
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser20@example.com
+Address=Địa chỉ
+Phone=abc123
+
+2025-10-23T12:09:51.0595341Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:09:51.0595341Z | NormalizedPasswords | User:newuser20
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:13:45.4701284Z | Early Register entry point
+__RequestVerificationToken=kqXsXZbDceUd12dWswCGOC9ozHBQfiya-KT2U6S7IEJMRaPt_9N6ULXlbOH3O8pStZlGWgEjHvQYIKEEoLylRTnqAKDPCi-hwZgQLft_rCM1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:13:45.4713628Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:13:45.4738879Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:21:37.6777263Z | Early Register entry point
+__RequestVerificationToken=TBk3n8aC4iQ1t6fjwMN789-xxEkOJ8XlIsAT18_x1RrqTtcc3avZ8t7Xql4kKoURl7hpTnO9FBi3RUDiQRpgMlCrJDFlRsY5B5WeuMbvVG01
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:21:37.6787352Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:21:37.6801935Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:30:49.9637659Z | Early Register entry point
+__RequestVerificationToken=baQEjRz5ikSxrZEJR18OPFfPq-m00eoRhjB-FGEpP4aHJuDvrPrSycsE0aFKvDXYPS-uoKf3mBx-7KCVdF4_TB_NJIEogioa9eV83DlCm4k1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:30:49.9651653Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:30:49.9663494Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:42:37.5310286Z | Early Register entry point
+__RequestVerificationToken=yDuzAa4_N6OaP97E_-DT-S2HvAZSzo5htNpJg0ZS7E9ND71J_oau3txkrz5-SPM1gNb5kCxyy1n_ATQC7OsyL4dNYCo06z0P2OlP3TcwuJU1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:42:37.5333162Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:42:37.5347542Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:46:58.3318824Z | Early Register entry point
+__RequestVerificationToken=2Bk3MV_jtl5gVQXpiflwii6YkaNWK8G8A30yTEsazag9xieq81n01xmEH7iMDMMkSi2n21DR7gvUtnOoOqSskyF5m4rYw9tEitfsMgmjq7k1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:46:58.3328860Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:46:58.3339088Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T12:56:46.9996718Z | Early Register entry point
+__RequestVerificationToken=Tt7nphXkV3xkIQaq0q8hnNG4DaJQYdoCEFR5YtZ3m4QWuq_BXs_zgRFGxzG7WGlmoKXfJHjapmxiMlkmQajBgVKVtrMGeBwa9uTa3jzkjvU1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T12:56:47.0006762Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T12:56:47.0031065Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:02:46.0585908Z | Early Register entry point
+__RequestVerificationToken=cb6VFLzCES7PXtbESNVZVepk4Jw1_fQhI0z0s4qgmSS12tqcnY3DWPfu5nApSO79Un1JuwJHXbkD9JnzD_kq8_iRE7iaq4E5Lh8nEkefzqM1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T14:02:46.0615918Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:02:46.0643266Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:43:38.6601620Z | Early Register entry point
+__RequestVerificationToken=Zi5xC3iT4zAHqGQPGjzD-sRy3liKFCmpESXChhbuk_9QRnnNDRfImcTyDgEVEjs6RAxzLMuFZx9yVF1r1yZ7X6Y_pYbGrUHaTnNJ2Z6XtZ81
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T14:43:38.6601620Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:43:38.6601620Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:47:02.5227956Z | Early Register entry point
+__RequestVerificationToken=FJ0U_IBhcXe6noSsmBK12KCnSFObsnI5kfN7xmRrCaGGdNoyDrRbtDubC30v78D1zWbgTs1S4vXGgrqL6mpqBDH5O_OuhBMbk6ihvVKYgv41
+Role=Khách Hàng
+Name=Phan Duy
+UserName=newuser10
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser10@example.com
+Address=Nguyễn Kiệm, Gò Vấp
+Phone=0909000010
+
+2025-10-23T14:47:02.5239362Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:47:02.5239362Z | NormalizedPasswords | User:newuser10
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:48:13.5171329Z | Early Register entry point
+__RequestVerificationToken=SOCCU5M3EQGDoNX1347RAVa14J2Z0HEnGMKoIy-1UvZja8zRXiyyggVzkrEzKGe8NJwB6HQqgztVbstt1PcgUQ4HY0Ward_V29ZeFqqzjqs1
+Role=Khách Hàng
+Name=User Seed
+UserName=existingUser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=seeduser@example.com
+Address=Seed Addr
+Phone=0909000013
+
+2025-10-23T14:48:13.5186013Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:48:13.5191067Z | NormalizedPasswords | User:existingUser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:48:56.5840804Z | Early Register entry point
+__RequestVerificationToken=atvAJ79NWi6Ggw-bvaFIAc_rKD91RnvLiytpEC3EODSM4PZ8D_iMWmK59VpGFzwkXfHrk6BBWp8LNPAi1-XPcCq1qxMl9linXaMC9gcItOg1
+Role=Khách Hàng
+Name=User Seed 2
+UserName=newuser14
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=exist@example.com
+Address=Seed Addr
+Phone=0909000014
+
+2025-10-23T14:48:56.5840804Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:48:56.5840804Z | NormalizedPasswords | User:newuser14
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:49:40.0247153Z | Early Register entry point
+__RequestVerificationToken=kqfTT9rqRr_H6P5wjJ3FuKge8gFNKdd4oJnFc-8ZjdzUiZg54vEFQWdrs0yeUlCNQ5dorn9XLNxdbJRDsYwgX73zFDVqQgBvgan7wSabzMM1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-23T14:49:40.0257143Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:49:40.0257143Z | NormalizedPasswords | User:newuser15
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:49:42.6152999Z | Early Register entry point
+__RequestVerificationToken=RV7UFXvLO0S8VoAaeSgTkPAcqj8f48eDpSIWO0X2gu7QnzbizRnFIhAN647HPwoYfLKIrrT7U-m6YPnaSgcLI1_3hWOoLZAUoQMBxSl-Cvc1
+Role=Khách Hàng
+Name=Long User
+UserName=newuser16_long
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser16@example.com
+Address=Địa chỉ
+Phone=0909000016
+
+2025-10-23T14:49:42.6157686Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:49:42.6157686Z | NormalizedPasswords | User:newuser16_long
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:50:05.6521091Z | Early Register entry point
+__RequestVerificationToken=pTllWlvp6gedKsdJQKnkkZpYRcGd89ZHSZgdyO4qSgByTfYfTAl-JD36Cu-ttJbsbUdm_i8cK2SiR2pQjVt2XFtXSlzow8zRrAba4fnf2fM1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-23T14:50:05.6526224Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:50:05.6526224Z | NormalizedPasswords | User:newuser17
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:50:08.2334396Z | Early Register entry point
+__RequestVerificationToken=4hrF6EcsXHTcbqvDRHi3HRdr5kwn_TeCXE5ODkDVlqtTOVk7aiBdLdWZpjjHhx7ezS4Er1yAC_jQ2utvJ_rDW2BL8ROMmJ1CXpX0HN6T4j81
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-23T14:50:08.2344434Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:50:08.2344434Z | NormalizedPasswords | User:newuser18
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:50:10.8680316Z | Early Register entry point
+__RequestVerificationToken=DsuhlazSVJ5J2oC-biF3aKz51cNZsQS3ZLKEEzBwUm6wOaNgKO0fJuiVqq0ZDGNRJBDFVvJAer6N5BV1UqFkHOjGpI2DmK-GOc-XYO-Re-c1
+Role=Khách Hàng
+Name=Valid Anti Missing
+UserName=newuser19
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser19@example.com
+Address=Địa chỉ
+Phone=0909000019
+
+2025-10-23T14:50:10.8690348Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:50:10.8690348Z | NormalizedPasswords | User:newuser19
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:50:54.0933039Z | Early Register entry point
+__RequestVerificationToken=etuPwHhto8n0uOVlsbRZjQ7mGwxKj_1Fh8yhd4MgMEiweXkAIPFvyd-KMiRTZamRRQnwvcnBgpzgBdqDodNyg3rpq2VOsY_uoc85BYul0JY1
+Role=Khách Hàng
+Name=Phone Alpha
+UserName=newuser20
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser20@example.com
+Address=Địa chỉ
+Phone=abc123
+
+2025-10-23T14:50:54.0933039Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:50:54.0933039Z | NormalizedPasswords | User:newuser20
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T14:56:20.8559742Z | Early Register entry point
+__RequestVerificationToken=pXWl8UBfnt3nrjnmwW5BmbJRD6KEF7C6XTzy_X5dgRmyT8LNvN7C0Z6RLXTFR5Bc1YDWAn5iJ08htYuAbmpCtonEAxSjtLbQztoP6tO9Siw1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T14:56:20.8574794Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T14:56:20.8588140Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T15:03:03.7758676Z | Early Register entry point
+__RequestVerificationToken=RWWR_8h2WHikQB33gtdpSEEXsLhQr1yD--CoP0Ye9Gq_Io8DdvVb4tG4T7YCVIRLrbUUqQeWxVySl11mLBz-VjDJlgtUOHt5izgnIC2HkPs1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T15:03:03.7758676Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T15:03:03.7768952Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T15:06:40.3064236Z | Early Register entry point
+__RequestVerificationToken=e2zr8_yh9UVaEbU0ZsFApsDqbI8Xm5K9p5nOExku4tyNt47lKAg6kckZ1oIH56hVaLxKcHMStVoUjfGNfB-GtLMWpUJiPzYdw8HS0rXPKis1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T15:06:40.3074539Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T15:06:40.3074539Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T15:08:23.9727712Z | Early Register entry point
+__RequestVerificationToken=Bk20FGn7tcUs9nXuNnRgjpMYadhKv00WzdtGlblVTbVScblOSW1-onzU85bIBPds4hd7mE3Ql0xc74KV04de4lCs_TswYDnPzqj5A1_szHg1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T15:08:23.9741012Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T15:08:23.9741012Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T15:12:14.3379197Z | Early Register entry point
+__RequestVerificationToken=RQrbtyj_ryivzDR3ZUvMOs5GlZxT0xQJR62dnQWsiOP8pTPuqXd_I3X7yObNGxkvoieE4JIvDCFXkud1t6Wm4W8dfKL0bImOvMuIKJ60oGE1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T15:12:14.3391922Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T15:12:14.3391922Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T15:12:58.3881409Z | Early Register entry point
+__RequestVerificationToken=viWLDgc5S6UZ0mrVO346T61sudWPgEQs1o_8_SJPaD53iRRS9clFXIwvZK6kdM3U2o22jLG7AhKkapTqzr96qprv0Ju1r4v5JQToUoLXqJQ1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T15:12:58.3891447Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T15:12:58.3891447Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T15:15:57.3621996Z | Early Register entry point
+__RequestVerificationToken=I4XARcGMmS_YcA10WFw6GXTv2VqMohaulnQ_oQaSRQtdD6k9iRAAWOKTo-z9S1iQquvG_SVp9W9wvKDk2FWpuIGvVECrDIwizi2Y744Cnog1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T15:15:57.3636441Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T15:15:57.3648551Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-23T15:17:33.5389869Z | Early Register entry point
+__RequestVerificationToken=WzeKHIdSeoeDEG80iSI5pAh7geah7ODzfVJkrafZ8SRhYs4TfjjK2e7CZEtjR-Tu8e8BzTLmfhzpDq-5xDa-e06w1_24xeflzt6_uMZiKBE1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-23T15:17:33.5399942Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-23T15:17:33.5419947Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T20:11:40.1181996Z | Early Register entry point
+__RequestVerificationToken=KXuNo9HplRFFJJ9CUfIB_ILZi4Le7zbYDH8zlzJxE_6-JwcZmjPxd587cbIJy6hdUTrtkmWeaVJzubOTT3d6Kb18mTViEQNNSN-fnxm3WqY1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T20:11:40.1227960Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T20:11:40.1233005Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T20:19:28.5294314Z | Early Register entry point
+__RequestVerificationToken=YXazOQ2Oh2aEfpfHvu25HE6WjGfl-wa0d0E-N_NccvMNzftr0d5D56R6AtLVPQ9qJw5Mzt_TAWP0SJYZsIqCn43n8B8Fo0-GaTva-oF4P5c1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T20:19:28.5319832Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T20:19:28.5346988Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T20:35:11.1585232Z | Early Register entry point
+__RequestVerificationToken=aytFrHOWSPl_uyQcmWaxx5uqgLqWc1nq1oAPCS36zF0J3kEdNSI01X4Ak3PbVqfh4OHRsrZTQbsox6ibERQAbCYFTyTso68EZvwAi4Fbzto1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T20:35:11.1610165Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T20:35:11.1620220Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T20:46:01.9765655Z | Early Register entry point
+__RequestVerificationToken=2hPGJO_9BMDfmbipx7ADOvzoC8wx9oeXFbLRuXk8ixBWX1p-9IWJMbvY55m5nRrTXfZnMu371IwZY1vYeOHXn4roBhIleTHoUiFSBEui4q41
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T20:46:01.9791416Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T20:46:01.9796451Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T20:56:09.8235459Z | Early Register entry point
+__RequestVerificationToken=m8BDWFgJ_fk1djqylseZh6H0YlV_WE9G-V8YGwkvNcSWz_cI9GM8fUXeGWme8ZU-JzYiivAY88OQqy6UVSTYcpZDKu1_xCuEcRVVACUWFEk1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T20:56:09.8245534Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T20:56:09.8257258Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:08:54.7116697Z | Early Register entry point
+__RequestVerificationToken=COIlNWI-72-GA839t69rKE0DC_u6dtNmxOaYHGZldtZolpsStI5OB4fvs6gtePuo3QBisVslB9CZVBjC-dmP51B1kKtsPxmv5Ly7pNliSA01
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:08:54.7155189Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:08:54.7165241Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:17:30.4638983Z | Early Register entry point
+__RequestVerificationToken=_6wmDFsNOJoRy29GtCTbxq2GKO_-r6vZcKeDQBzaits6HwLIX7EWr4sbjGmK8bjM3gQ6Lmr4y8asExbJW4vVAgO1-ykJs-aGtVNlGg4859o1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:17:30.4652083Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:17:30.4652083Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:20:43.0318340Z | Early Register entry point
+__RequestVerificationToken=UpHLrtflf3PmciRzHO816fUSZ9mq1GyKOVti6zAlmWNMhIlOwyP1wBmwETzkteKWPemABFZJ9yMjcxBXs2PoSWLcmsf8qgaONN2SeRxRvm81
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:20:43.0318340Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:20:43.0318340Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:28:02.8246891Z | Early Register entry point
+__RequestVerificationToken=6b3DVsI5277jYtm2gGdafqheM3Q3gAWSJeMZHVJqMr-w7Ot8IGKSZEwZAjzePynFtq5_6Q3b1RPH9OPvmEMbaP40PmdKGo7rcnxF9ruOcWA1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:28:02.8246891Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:28:02.8246891Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:29:35.8561891Z | Early Register entry point
+__RequestVerificationToken=eeBt9kGGFZ4Sz2yTt_vOn0InbLJXxUUN-xgDi8Gv6WqvLUGoTmNmkGDFypneSu0CFKxPv8XqBRH8HCuPFAboan8xnPymWv5hqyk-NnAd-iQ1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:29:35.8561891Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:29:35.8571890Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:40:23.7301215Z | Early Register entry point
+__RequestVerificationToken=hhj3KUVb8SMKQyuoV-UbCbGoavl_Srk34VCxYJUoRXTNIyeyTr3_1_JEGCEgCmqmAKHoW4-Zz53UoyQEx1UI2Xb981yLIgzLE32RNJ69JnE1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T21:40:23.7315600Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:40:23.7326201Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:48:49.2090879Z | Early Register entry point
+__RequestVerificationToken=CjFujnIaRO0bCJnSaSOUHWFRdCzlVbiZbH7IA64EYa_ADtTyieRIm130A7AJU-zONHaqE9es8h-KQ0HXpjJFlUtW0EQBIrzijW8gcLaxK-I1
+Role=Khách Hàng
+Name=Phan Duy
+UserName=newuser10
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser10@example.com
+Address=Nguyễn Kiệm, Gò Vấp
+Phone=0909000010
+
+2025-10-25T21:48:49.2100923Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:48:49.2110952Z | NormalizedPasswords | User:newuser10
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:50:56.9063363Z | Early Register entry point
+__RequestVerificationToken=kivNfjWLMNnhaOJTarZxDbBKR_GQb0EIsCFnaweQtCmBzZ2dV6arV2WO1pTKjQzraxCNwIpe6ArGYleBj3ENrzt0xpeBosxCeCaop3yBIxI1
+Role=Khách Hàng
+Name=User Seed
+UserName=existingUser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=seeduser@example.com
+Address=Seed Addr
+Phone=0909000013
+
+2025-10-25T21:50:56.9063363Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:50:56.9063363Z | NormalizedPasswords | User:existingUser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:50:59.9779471Z | Early Register entry point
+__RequestVerificationToken=ZMuZu-ORB9tQ0BcnB0A75J9NrtRYXmyF27iL_Vct_sookLoeupkUKrQTciCT7kaauRpjAdBDRueIufdkbPGP_UIKGBDmzGe5Y0ts3a6JGCQ1
+Role=Khách Hàng
+Name=User Seed 2
+UserName=newuser14
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=exist@example.com
+Address=Seed Addr
+Phone=0909000014
+
+2025-10-25T21:50:59.9779471Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:50:59.9779471Z | NormalizedPasswords | User:newuser14
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:51:03.1929499Z | Early Register entry point
+__RequestVerificationToken=dsemQWkTV1gwWKX89RC-JaNMrLsKIHz28492enEHpzDIJKLsGsjAhpDgwIKaeMe4_aDtUlEcQLClz7ReaPVAw0utP3Q2Ma8ZXwonokMcA401
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-25T21:51:03.1939500Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:51:03.1939500Z | NormalizedPasswords | User:newuser15
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:52:05.6451248Z | Early Register entry point
+__RequestVerificationToken=XB1ze8wLLn6b6MWC9GRO4fUADBsJZ2HqCtoPzHEAHO0-DU50FLqK7rZ4fa-MCqzw-rGBotHPnrThx76bYbmyoT56gpeoEzW5CR8ANdemHEA1
+Role=Khách Hàng
+Name=Long User
+UserName=newuser16_long
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser16@example.com
+Address=Địa chỉ
+Phone=0909000016
+
+2025-10-25T21:52:05.6451248Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:52:05.6451248Z | NormalizedPasswords | User:newuser16_long
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:52:07.9371426Z | Early Register entry point
+__RequestVerificationToken=6bKjH-yH0RWWp2A1oSFdrAHUcfyXPZrjhP60HIbzjpZddUxWGBqBfHOc0BESmMvw5c83cBHIeeGKphdDAMeWx46BC_2Yly9TnEpy3NnbpeQ1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-25T21:52:07.9371426Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:52:07.9371426Z | NormalizedPasswords | User:newuser17
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:53:10.5893028Z | Early Register entry point
+__RequestVerificationToken=hgcMnuqkdkijab7JNDOBZxAtpTStlZlBRCiUxu4hodZ07wq4YBDAJ0-wDbaNShFl4AXYSPceqCy8ljallgTIQGbHAgBPuyi117dDlkdGhls1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-25T21:53:10.5893028Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:53:10.5907369Z | NormalizedPasswords | User:newuser18
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:54:13.3016702Z | Early Register entry point
+__RequestVerificationToken=B-Q31arE8VLr_-7oZT22_B-Sqoxy7y8GuWg6PwG31772X05zrvhDpv8FGIhT4zcPonelXrjj5mXQwrSnasNgUYIikGBPTJ81HuE5Ydf-z381
+Role=Khách Hàng
+Name=Valid Anti Missing
+UserName=newuser19
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser19@example.com
+Address=Địa chỉ
+Phone=0909000019
+
+2025-10-25T21:54:13.3016702Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:54:13.3016702Z | NormalizedPasswords | User:newuser19
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T21:54:16.2948578Z | Early Register entry point
+__RequestVerificationToken=e4g7zrojRLD-iJ8rQCr3KDyit_n3ajXeTZ0jcgQacP4ejiTr3Qn67Uxslh2i_v-kqZCKxdKah3kLVfrjyzBteJEtw5Om7_Vkapqd1VM3sCU1
+Role=Khách Hàng
+Name=Phone Alpha
+UserName=newuser20
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser20@example.com
+Address=Địa chỉ
+Phone=abc123
+
+2025-10-25T21:54:16.2948578Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T21:54:16.2948578Z | NormalizedPasswords | User:newuser20
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:09:12.4590959Z | Early Register entry point
+__RequestVerificationToken=agYx630Gfe_e0oyudOwbC61MRchJLat623IegPqI2Tapi8Kdaq0mLRA8477r8bU3LBGqZLzrNIqKNPpWTU1YSqa0FCAbdenSXsZLk_YcIhw1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T22:09:12.4617488Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:09:12.4631389Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:20:30.5998894Z | Early Register entry point
+__RequestVerificationToken=AAucioQvd7C_yUulZerW2kKyxzHbVNe290r5OHo-S1eKpYTjc_2mrCdtKt2UQI0vO9dJZwvaFsH8Ivixz_KNe7g71l4CYmKGYYUc8haCHZs1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T22:20:30.6355653Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:20:30.6355653Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:26:49.4872132Z | Early Register entry point
+__RequestVerificationToken=0fu5N5EHcIDwLtjzO2fz7NhmgmHhAeJA3fui_bubC9G1J5OetjW8-UkQNZh3wuKI8JU1JmL-TArkYqnnN-EZMdp0MlqK3Mx_KkllJYHBv1k1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T22:26:49.4897774Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:26:49.4922261Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:28:17.6421527Z | Early Register entry point
+__RequestVerificationToken=HG177PY2Lh2C7zC7dWe_iUGC_RSiebvcboSa4L2TOF4NxVY85fk_LrXOpwB2oFhS3p_eiccY74pi5V_F2OLECFMenYoZRqwxF4SNfnHeaM01
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T22:28:17.6433282Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:28:17.6433282Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:33:59.6532844Z | Early Register entry point
+__RequestVerificationToken=0EeSsaAzIzbdM3cdBIjYZNR1wfJ4jx6NtKXHeh1C9gGdfr9F6RN6UpUWyF0qquJ84ZlNhDAW3R8fzw1LWnDLzJUlRAi-RCo0MLdbZ1Z2qlM1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T22:33:59.6558663Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:33:59.6558663Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:49:51.1091624Z | Early Register entry point
+__RequestVerificationToken=98ayIc9yWNwzzx47ugM7DllkhGrghHi2QJFaRe6ECfTyN6JiANnMMdTggF_WHKnYtWn1G9YKxxbevcR34e0bIl3CdMhfPnbqDWiAm_52yac1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-25T22:49:51.1101857Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:49:51.1101857Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:57:48.8273846Z | Early Register entry point
+__RequestVerificationToken=LzzPsAtGICiu0r37uDfWAid249xN8FyIvmW6yVneo6TR-XXtsJRzclpYQ38yC6WaH8Vajovmo_P1Dw5fnrPNgs7icw531xJuU-LQ8fd_dZ41
+Role=Khách Hàng
+Name=Phan Duy
+UserName=newuser10
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser10@example.com
+Address=Nguyễn Kiệm, Gò Vấp
+Phone=0909000010
+
+2025-10-25T22:57:48.8273846Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:57:48.8273846Z | NormalizedPasswords | User:newuser10
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T22:59:58.5709554Z | Early Register entry point
+__RequestVerificationToken=zBj9C5X3IaOTxgAQKn7wQOJq7lOvPzah6-vs7pUW6QUHCFHqC6tS1WFA6rfiyh0W0b3m0GycG-USIGL1d3JWX8LdVbWtD8cyFb7WzCc-LWk1
+Role=Khách Hàng
+Name=User Seed
+UserName=existingUser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=seeduser@example.com
+Address=Seed Addr
+Phone=0909000013
+
+2025-10-25T22:59:58.5709554Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T22:59:58.5720430Z | NormalizedPasswords | User:existingUser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T23:00:01.9446077Z | Early Register entry point
+__RequestVerificationToken=hHIPHuLWPbtS0bSJGvc9AChb5Xna2nrz2PM7NDE4Cv4S4y95a836NqJFtJhH-dqHTbNtEnm9kxAlCrLhhLB_7FPuSK_hgmlt_5LJsiKYdio1
+Role=Khách Hàng
+Name=User Seed 2
+UserName=newuser14
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=exist@example.com
+Address=Seed Addr
+Phone=0909000014
+
+2025-10-25T23:00:01.9473227Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T23:00:01.9473227Z | NormalizedPasswords | User:newuser14
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T23:00:05.6606092Z | Early Register entry point
+__RequestVerificationToken=W12E6xbS7cHK90q_Hrz7KlW6-p5UY5hCBcNjyEzY2mPXPBmXDdPyTOlUsgtbvru_I8FtOdexdr5lIqPoYw2E3GaIthwVrfbO4QEJoHynv2Q1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-25T23:00:05.6606092Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T23:00:05.6621043Z | NormalizedPasswords | User:newuser15
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T23:01:08.4362193Z | Early Register entry point
+__RequestVerificationToken=Ew4lesLa4H-W9g9heaUDne_3ggylgrN3DPFnaNtImoSSFtXoOEVOXUBBOylwNIrOxj0zWsQvdprr8FRuNjXmAJL93assQAVYnKFYb84kon81
+Role=Khách Hàng
+Name=Long User
+UserName=newuser16_long
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser16@example.com
+Address=Địa chỉ
+Phone=0909000016
+
+2025-10-25T23:01:08.4372200Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T23:01:08.4372200Z | NormalizedPasswords | User:newuser16_long
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T23:01:11.0530022Z | Early Register entry point
+__RequestVerificationToken=XTCDfQYzVAW8AxWGX14LBVMbLK8MiMM3OqZBLqyAgZjvNLXFRODdNaSAJfr9QefOw9KoEr0p8Io_FKXRxdUgH1Bk34BwqTR02dJcutXzrrE1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-25T23:01:11.0530022Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T23:01:11.0543964Z | NormalizedPasswords | User:newuser17
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T23:02:13.7021376Z | Early Register entry point
+__RequestVerificationToken=rEWzPU0xbV8t6dc1UX9Nt4NA1YZiMdPzfdju6Z6LPhLCVMR-KmeiycnFtjfuj6weX5iueSWXUnrkWJKoOLAngarIH1rZggNV6qEqouYb5dw1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-25T23:02:13.7021376Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T23:02:13.7033186Z | NormalizedPasswords | User:newuser18
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-25T23:03:16.3701235Z | Early Register entry point
+__RequestVerificationToken=HtYMnLo7Xue3aMPFKeknZU8mAZ7LS7vbwUHWST6XveIR4XVwYlO04mNh2WB7PMKbC6oeDzDaKCtaxwnGBE3iGW-F9A40fKAGn1k4ifuTbyc1
+Role=Khách Hàng
+Name=Valid Anti Missing
+UserName=newuser19
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser19@example.com
+Address=Địa chỉ
+Phone=0909000019
+
+2025-10-25T23:03:16.3712241Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-25T23:03:16.3712241Z | NormalizedPasswords | User:newuser19
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:13:57.5173798Z | Early Register entry point
+__RequestVerificationToken=lVyEckkVngvHxGFdKKSCvoHHWgKzWL9BCsQC1wHDyEMMwNoHDLEoCURdQCJrwd0O_VzaD-YD9mZF_yVsyG7LqTMz_Y363cbAQ8JAmxdmjAM1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-26T00:13:57.5202047Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:13:57.5214159Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:17:03.7626786Z | Early Register entry point
+__RequestVerificationToken=LGz5SOGJBjedKQuGPmV239VnWxeRJPjdkXIq5I3xTlHSzlYVfTBPG0w01N5atjpAKq7KjaZyaGtNYklW0iTSg6DFgbDcW3_KgCGbx0lweRM1
+Role=Khách Hàng
+Name=Phan Duy
+UserName=newuser10
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser10@example.com
+Address=Nguyễn Kiệm, Gò Vấp
+Phone=0909000010
+
+2025-10-26T00:17:03.7652236Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:17:03.7652236Z | NormalizedPasswords | User:newuser10
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:17:51.3419365Z | Early Register entry point
+__RequestVerificationToken=-JpMs3RDSclzed8I9m7tCbxELHnemdmD1AIMmwQCFcrzvhHHZscBEwX4TaKn0QMbOn_pYuLwkbJfw1thg-ebrOy1T9wH_2wHwDPxjV2PUa01
+Role=Khách Hàng
+Name=User Seed
+UserName=existingUser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=seeduser@example.com
+Address=Seed Addr
+Phone=0909000013
+
+2025-10-26T00:17:51.3419365Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:17:51.3432834Z | NormalizedPasswords | User:existingUser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:17:54.4358278Z | Early Register entry point
+__RequestVerificationToken=DIZMo_bkE9erUsNravedZ0scw4oG2W8kGmbfemt_6OcaJ8-tJSX-GFJVQ4AHmZFe5gPPJMzVagAJCoyH3mH0HpUkgtNsUvWo0Hoq7X7qUQ41
+Role=Khách Hàng
+Name=User Seed 2
+UserName=newuser14
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=exist@example.com
+Address=Seed Addr
+Phone=0909000014
+
+2025-10-26T00:17:54.4368368Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:17:54.4368368Z | NormalizedPasswords | User:newuser14
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:17:57.5713817Z | Early Register entry point
+__RequestVerificationToken=TdK6SK-wuCvspaa0-k7bQi5dh11hNY46BT7gdQNu_Jei4vzXnYAmvaHv1LS1QLDBkyxAfAZYShMSwABv9YeRh5ujhyGu2DQWssmHF96IDmw1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-26T00:17:57.5723808Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:17:57.5723808Z | NormalizedPasswords | User:newuser15
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:18:20.2036357Z | Early Register entry point
+__RequestVerificationToken=sveteJMrf9tf7KNxwD-WuU3hdp9TBAatZ0I44CZFajZtkAMDaPtIGmUGp9AQZNT2KLkQ-lBZmuaPTXhfhCUx0jVdJAKztbQhvdMIj1tGiDc1
+Role=Khách Hàng
+Name=Long User
+UserName=newuser16_long
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser16@example.com
+Address=Địa chỉ
+Phone=0909000016
+
+2025-10-26T00:18:20.2046476Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:18:20.2046476Z | NormalizedPasswords | User:newuser16_long
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:18:22.7316829Z | Early Register entry point
+__RequestVerificationToken=z_Gy7HJW8r7bS_WPSxDmFHpVSeyKVs997jw6-ZTLb7k08hztTm6tSiAffXIYCFmkQgzCt1mfW49WdEoMPK0dTaNWTsPw2GaOmT2dWRxAfmo1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-26T00:18:22.7316829Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:18:22.7316829Z | NormalizedPasswords | User:newuser17
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:18:45.2539299Z | Early Register entry point
+__RequestVerificationToken=5-UgiF4xx9pdrWLXGGzZItPeCJAPKCMJoz7vm3c6atNycyV9hWYJJpC2Ywbg1AaK_kSPMQ98bIdm37mfi_KkER1DDKhMh4u3jFfsfQNcWK01
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-26T00:18:45.2560280Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:18:45.2570322Z | NormalizedPasswords | User:newuser18
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:19:07.5589256Z | Early Register entry point
+__RequestVerificationToken=-KlXEXFDkysrmvsqWHl392yxwv3RDTxwNRg8UHSWOB7OqXh1esIEPHpRDCdFhv5C8Gfw1xwqS1Xi6KSCu4MgaAJdkkBGDZBqiCwUw_Nd4aU1
+Role=Khách Hàng
+Name=Valid Anti Missing
+UserName=newuser19
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser19@example.com
+Address=Địa chỉ
+Phone=0909000019
+
+2025-10-26T00:19:07.5589256Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:19:07.5589256Z | NormalizedPasswords | User:newuser19
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:19:10.6624997Z | Early Register entry point
+__RequestVerificationToken=iJrRoLQrNvBzYc8HqrYVbSGogyxFp-yY7x64xjxCmYW2OR-8W8CVus3H4jmpV9_OTgn5c4g7TW2icV68-SNxenty9b4fjjD2W5zJWnY1Bjg1
+Role=Khách Hàng
+Name=Phone Alpha
+UserName=newuser20
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser20@example.com
+Address=Địa chỉ
+Phone=abc123
+
+2025-10-26T00:19:10.6635054Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:19:10.6635054Z | NormalizedPasswords | User:newuser20
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:30:17.3265921Z | Early Register entry point
+__RequestVerificationToken=PjomhYP7w4gIyROtgx1N2I1NrXcaz-ofhDH2ayqNK6wP6-KJpXzLunxdtNJOucu12TiYY_AE2qu5krP6D0QYPm57tn8r_Nwjt0ZqN6QbMIk1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-26T00:30:17.3276408Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:30:17.3276408Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:33:22.4898582Z | Early Register entry point
+__RequestVerificationToken=0rL5lEY1DzsldbPZZ3DeGxvnqKrtDnt1wV4xGw-igV7RdWLTB5hiQMAp9UtawFSmjrWzxjGYS-klsJSJAVYtn0EByseHpprA8__n473GVX81
+Role=Khách Hàng
+Name=Phan Duy
+UserName=newuser10
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser10@example.com
+Address=Nguyễn Kiệm, Gò Vấp
+Phone=0909000010
+
+2025-10-26T00:33:22.4908633Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:33:22.4908633Z | NormalizedPasswords | User:newuser10
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:34:11.4389439Z | Early Register entry point
+__RequestVerificationToken=0vsTUaN8q1h5sTcFkrKZ9I4w1mU5LlbTa6x9Qn3jgFztm8tlrae22eSYDwePoIexEPsCs8Lt5V6l9H2f3H8rO-SQfTjY7ghK6nFqmZtO29A1
+Role=Khách Hàng
+Name=User Seed
+UserName=existingUser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=seeduser@example.com
+Address=Seed Addr
+Phone=0909000013
+
+2025-10-26T00:34:11.4389439Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:34:11.4389439Z | NormalizedPasswords | User:existingUser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:34:14.6476166Z | Early Register entry point
+__RequestVerificationToken=vS6gCeLGdNe2bjw2ZULrTvbWIgAxO3lVvmFd8cIuNszcMXHNWnC_GiRfoeVgKzT3anNzmQZsXxoWhKFq_W9j3QQK_qfUJaWNp3_O1Al3bsQ1
+Role=Khách Hàng
+Name=User Seed 2
+UserName=newuser14
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=exist@example.com
+Address=Seed Addr
+Phone=0909000014
+
+2025-10-26T00:34:14.6487760Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:34:14.6487760Z | NormalizedPasswords | User:newuser14
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:34:18.0523024Z | Early Register entry point
+__RequestVerificationToken=rIbzeQb-EkBbK5fBq80L-zrlsJC_TH7bSLE0xVCbS8BOh13mauuWGJaxIHtawcqHT4C6WhmpbVosUaMg2nZ7mmtSAr7_kpVyY0biO0l17ZA1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-26T00:34:18.0530557Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:34:18.0535622Z | NormalizedPasswords | User:newuser15
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:34:40.9158171Z | Early Register entry point
+__RequestVerificationToken=ni8kxfZzFhl1nw3FvkH1v8HTAxW5pqbtl1xIHjgutViLiV_GRUNSON00JIdHDqDSyhB4ZRy5ejc_oQ3jri1N9vBx3vODtEY2gVrTcNSSi3o1
+Role=Khách Hàng
+Name=Long User
+UserName=newuser16_long
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser16@example.com
+Address=Địa chỉ
+Phone=0909000016
+
+2025-10-26T00:34:40.9158171Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:34:40.9172938Z | NormalizedPasswords | User:newuser16_long
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:34:43.5027484Z | Early Register entry point
+__RequestVerificationToken=_hlq76ff1BC3wyBjttAs__B2dviNA1ru065yagfILe8S_ojIxgrQ59uBgIrtV6ExFMXmij4Q355IHXvEw3FFoSQmimTGotQhPB2l2z7YlCQ1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-26T00:34:43.5027484Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:34:43.5027484Z | NormalizedPasswords | User:newuser17
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:35:06.4699784Z | Early Register entry point
+__RequestVerificationToken=5-P7rMNcczN5hVoXBEcPeO8bRMn7VdkWNUhlUqrq_UwluyHYENYLVkrJaEg2DLQJP6nFFNwudlI5kkwj4uuYs3RQYg-RbcQa3MroFUdu26I1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-26T00:35:06.4714462Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:35:06.4726157Z | NormalizedPasswords | User:newuser18
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:35:29.2567847Z | Early Register entry point
+__RequestVerificationToken=xZQE5Fsd22yViuo1Mo1Fh4YR_3QMiA1poVjjshlxtLDxYObM-XOUZyJMBg2nGTdmgFhqvGcEU4cf4qaeEpf7XMInG2XoR6QLJO5ep_covtQ1
+Role=Khách Hàng
+Name=Valid Anti Missing
+UserName=newuser19
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser19@example.com
+Address=Địa chỉ
+Phone=0909000019
+
+2025-10-26T00:35:29.2582018Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:35:29.2587049Z | NormalizedPasswords | User:newuser19
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:37:17.7055586Z | Early Register entry point
+__RequestVerificationToken=PeRqjAOVD4ArDAFGjas9O-2wOtLyO8Xten2ycwrNQdhF8xUoI1Ir4R8554nBuwOtpWBnx02CNkycNvvWT6DPx00O8FpobFmz25TcESpkMNg1
+Role=Khách Hàng
+Name=Phone Alpha
+UserName=newuser20
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser20@example.com
+Address=Địa chỉ
+Phone=abc123
+
+2025-10-26T00:37:17.7055586Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:37:17.7065662Z | NormalizedPasswords | User:newuser20
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:45:02.8744997Z | Early Register entry point
+__RequestVerificationToken=W6wKlEhKLfjM8gV8xWNI7_3cJcTilK1_lohZe1GkY-Gp0w4cdvjEw9qmxfqFmBT2jfU9aRNxQbIQKzk-veF3BLC_tmGf95Cl1_CPua3b_SY1
+Role=Khách Hàng
+Name=Nguyễn Văn An
+UserName=newuser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser01@example.com
+Address=12 Phan Chu Trinh, Hà Nội
+Phone=0909123456
+
+2025-10-26T00:45:02.8755210Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:45:02.8755210Z | NormalizedPasswords | User:newuser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:48:06.6538409Z | Early Register entry point
+__RequestVerificationToken=04zZT0b2oYk476vDg6YtAkVG2EpkYmoWuK90ziKnRNh3fwfxLmwculaTIV_Gfs2v3T-HaQ7Zys1Lz8Rd9PhrHXAzq69oW6qYfywD8tPCNuY1
+Role=Khách Hàng
+Name=Phan Duy
+UserName=newuser10
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser10@example.com
+Address=Nguyễn Kiệm, Gò Vấp
+Phone=0909000010
+
+2025-10-26T00:48:06.6548814Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:48:06.6548814Z | NormalizedPasswords | User:newuser10
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:48:54.0393698Z | Early Register entry point
+__RequestVerificationToken=lQUA9WPZ7Xe8Kn1DcG4xtFMaHiQYPJS_0nXJu2c7Gd5twwNo-ORzx9I_Ru4Ichgi4L_pS-zLAfyalPAgS-YnTg_ck0HVJi_tfC5lmAyrn2U1
+Role=Khách Hàng
+Name=User Seed
+UserName=existingUser01
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=seeduser@example.com
+Address=Seed Addr
+Phone=0909000013
+
+2025-10-26T00:48:54.0393698Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:48:54.0404181Z | NormalizedPasswords | User:existingUser01
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:48:57.0177630Z | Early Register entry point
+__RequestVerificationToken=O1Xdf2UuHW--nYoEC7u9KyLz4HXmAU_hbqlDhaLfIRZJVNyFVqdwsAjzC9kOgMqR_SmeMes8yrU7osdQEdS31Y70_9bKJRCH0IyT9k8svfM1
+Role=Khách Hàng
+Name=User Seed 2
+UserName=newuser14
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=exist@example.com
+Address=Seed Addr
+Phone=0909000014
+
+2025-10-26T00:48:57.0187675Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:48:57.0187675Z | NormalizedPasswords | User:newuser14
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:49:00.0070582Z | Early Register entry point
+__RequestVerificationToken=Yy5Eqj0isxEYnEi9BLLOrUFvpiD8zhWZSOEU7mZL375ZC8KbO8A0iShIp3RPfLXdS9ESdeGQxtLYz5p-dNYrjSbBLt5jUMWf6rNBrBEVj2w1
+Role=Khách Hàng
+Name=AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA
+UserName=newuser15
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser15@example.com
+Address=Địa chỉ dài
+Phone=0909000015
+
+2025-10-26T00:49:00.0070582Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:49:00.0080614Z | NormalizedPasswords | User:newuser15
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:49:22.3779748Z | Early Register entry point
+__RequestVerificationToken=fgnVLAYKNOjl2yk3yABo-lJLyVdugUsLQCZpvSK6PfUCn687GPJxbvWi6Lj5PJGfRd-aG5i6IoeFxEKEo4x6dcpwP5UZSnCs1hctteuMmSQ1
+Role=Khách Hàng
+Name=Long User
+UserName=newuser16_long
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser16@example.com
+Address=Địa chỉ
+Phone=0909000016
+
+2025-10-26T00:49:22.3779748Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:49:22.3779748Z | NormalizedPasswords | User:newuser16_long
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:49:24.7360077Z | Early Register entry point
+__RequestVerificationToken=Qcx8OC5NoMIlQ_ELXHsrJHKRCbVaAoJaNk5Tq6Kw-x61Ofm0Dl9fxL0xpw-AP5viOvlG_8eWihf05Zyulr9UyMKRW3XNRzLUNiHYSZvX0po1
+Role=Khách Hàng
+Name=Long Email
+UserName=newuser17
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=eeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeeee@example.com
+Address=Địa chỉ
+Phone=0909000017
+
+2025-10-26T00:49:24.7370048Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:49:24.7370048Z | NormalizedPasswords | User:newuser17
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:49:47.0539239Z | Early Register entry point
+__RequestVerificationToken=0bj2ssaKUF_FuGZvh8jQRS57rgl-V4ieyqDaBMQhZejVWTFzzYwMxP-wjvotsfSv7dy3izVvLmLxjxvNwBSaO655F7rroJRKxLiSgiL0xAw1
+Role=Khách Hàng
+Name=Phone Long
+UserName=newuser18
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser18@example.com
+Address=Địa chỉ
+Phone=0123456789012
+
+2025-10-26T00:49:47.0539239Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:49:47.0539239Z | NormalizedPasswords | User:newuser18
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:50:09.5722972Z | Early Register entry point
+__RequestVerificationToken=qDul__oCvHyCicpc9J0DDNIlJKN1SQ5uXiX1Lggxg5HBLjYV1d8KCYeYj3BLtTnNGYmpXSoOO262njmxtngte9VdeibBbpXDyUeNXy_NtCk1
+Role=Khách Hàng
+Name=Valid Anti Missing
+UserName=newuser19
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser19@example.com
+Address=Địa chỉ
+Phone=0909000019
+
+2025-10-26T00:50:09.5736001Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:50:09.5736001Z | NormalizedPasswords | User:newuser19
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2025-10-26T00:51:59.9027355Z | Early Register entry point
+__RequestVerificationToken=NNKF4q-XQhMJ_JzAhwENwIbGj-n8A6KbSd9pZOwD1SSwBeoYnLVs6FnsOhnCmVqap5UgFoJeJtZdoYqQ29yMRY0lWgFgJKw9jJWByTCojxQ1
+Role=Khách Hàng
+Name=Phone Alpha
+UserName=newuser20
+Password=Abcd12
+PasswordConfirm=Abcd12
+Email=newuser20@example.com
+Address=Địa chỉ
+Phone=abc123
+
+2025-10-26T00:51:59.9037382Z | Early password check
+RawPassword=Abcd12
+RawPasswordConfirm=Abcd12
+
+2025-10-26T00:51:59.9043696Z | NormalizedPasswords | User:newuser20
+NormPassword=Abcd12
+NormPasswordConfirm=Abcd12
+
+2026-01-28T06:44:16.2944768Z | Early Register entry point
+__RequestVerificationToken=FdgkwOhaUbDn_JTRPDESp1pecWq-JUUf5CTyTHVu-0Au6cljMx6EjdCmbxKGOLzmbXiwY8V1gKNstgEqjS_BBtw88NorvRsRbfX9jCQj2m41
+Role=Khách Hàng
+Name=hong thu
+UserName=hongthu12
+Password=123456
+PasswordConfirm=123456
+Email=hongthu@gmail.com
+Address=55 HN
+Phone=0987654321
+
+2026-01-28T06:44:16.2983220Z | Early password check
+RawPassword=123456
+RawPasswordConfirm=123456
+
+2026-01-28T06:44:16.3002871Z | NormalizedPasswords | User:hongthu12
+NormPassword=123456
+NormPasswordConfirm=123456
+

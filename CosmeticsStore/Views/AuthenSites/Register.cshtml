@@ -1,0 +1,178 @@
+﻿@model CosmeticsStore.Models.Customer
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng kí</title>
+    <link href="~/Content/AuthenForms/style.css" rel="stylesheet" />
+    <link href="~/Content/AuthenForms/style2.css" rel="stylesheet" />
+</head>
+
+<body>
+    <div class="main">
+        @using (Html.BeginForm("Register", "AuthenSites", FormMethod.Post, new { @class = "form", id = "form-1" }))
+        {
+            @Html.AntiForgeryToken()
+            @* Ensure the server-side Required Role property is submitted for new registrations. This avoids a model validation error
+               because the Customer.Role property is decorated with [Required]. We set a sensible default here. *@
+            @Html.Hidden("Role", "Khách Hàng")
+            <h3 class="heading">Thành viên đăng ký</h3>
+            <p class="desc">Cùng nhau mua sắm tại Thuốc Cosmetics ❤️</p>
+            @* Show all validation errors including property-level ones in the form-info area so UITests can reliably detect server-side messages *@
+            @Html.ValidationSummary(false, "", new { @class = "form-info" })
+            <div class="spacer"></div>
+            <div class="form-group">
+                <label for="Name" class="form-label">Họ Tên</label>
+                @Html.TextBoxFor(model => model.Name, new { @id = "Name", @class = "form-control", @placeholder = "VD: Lê Thị Ngọc Ánh", required = "required" })
+                @Html.ValidationMessageFor(model => model.Name, "", new { @class = "form-message" })
+            </div>
+            <div class="form-group">
+                <label for="UserName" class="form-label">Tài khoản</label>
+                @Html.TextBoxFor(model => model.UserName, new { @id = "UserName", @class = "form-control", @placeholder = "VD: NgocAnh203", required = "required", autocomplete = "username" })
+                @Html.ValidationMessageFor(model => model.UserName, "", new { @class = "form-message" })
+            </div>
+            <div class="form-group">
+                <label for="Password" class="form-label">Mật khẩu</label>
+                @Html.TextBox("Password", Model?.Password, new { type = "password", @id = "Password", @class = "form-control", @placeholder = "Nhập mật khẩu", required = "required", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(model => model.Password, "", new { @class = "form-message" })
+            </div>
+            <div class="form-group">
+                <label for="PasswordConfirm" class="form-label">Nhập lại mật khẩu</label>
+                @Html.TextBox("PasswordConfirm", Model?.PasswordConfirm, new { type = "password", @id = "PasswordConfirm", @class = "form-control", @placeholder = "Nhập lại mật khẩu", required = "required", autocomplete = "new-password" })
+                @Html.ValidationMessageFor(model => model.PasswordConfirm, "", new { @class = "form-message" })
+            </div>
+            <div class="form-group">
+                <label for="Email" class="form-label">Email</label>
+                @Html.TextBoxFor(model => model.Email, new { @id = "Email", @class = "form-control", @placeholder = "VD: ngocanh203@gmail.com", required = "required", autocomplete = "email" })
+                @Html.ValidationMessageFor(model => model.Email, "", new { @class = "form-message" })
+            </div>
+            <div class="form-group">
+                <label for="Address" class="form-label">Địa chỉ</label>
+                @Html.TextBoxFor(model => model.Address, new { @id = "Address", @class = "form-control", @placeholder = "VD: 234 Lê Quý Đôn, Tp.Thái Bình", required = "required" })
+                @Html.ValidationMessageFor(model => model.Address, "", new { @class = "form-message" })
+            </div>
+            <div class="form-group">
+                <label for="Phone" class="form-label">Số điện thoại</label>
+                @Html.TextBoxFor(model => model.Phone, new { @id = "Phone", @class = "form-control", @placeholder = "VD: 0346587763", required = "required", autocomplete = "tel" })
+                @Html.ValidationMessageFor(model => model.Phone, "", new { @class = "form-message" })
+            </div>
+            <div class="wrapitem-center">
+                <button type="submit" class="form-submit">Đăng ký</button>
+            </div>
+            <div class="wrapitem-center">
+                <a class="form-link" href="@Url.Action("Login","AuthenSites")">Đã có tài khoản? <b>Đăng Nhập</b></a>
+            </div>
+    }
+    </div>
+    <script src="~/Content/AuthenForms/validator.js"></script>
+
+    <script>
+        Validator({
+            form: 'form-1',
+            errorSelector: '.form-message',
+            formGroup: '.form-group',
+            rules: [
+                Validator.isRequired('#Name'),
+                Validator.isRequired('#UserName'),
+                Validator.isRequired('#Password'),
+                Validator.minLength('#Password', 6),
+                Validator.isRequired('#PasswordConfirm'),
+                Validator.isConfirm('#PasswordConfirm', function () {
+                    return document.querySelector('#form-1 #Password').value
+                }, 'Mật khẩu nhập lại không chính xác'),
+                Validator.isRequired('#Email'),
+                Validator.isEmail('#Email'),
+                Validator.isRequired('#Address'),
+                Validator.isRequired('#Phone'),
+            ]
+        })
+    </script>
+
+    <script>
+        // Ensure server-side validation messages rendered into .form-info are visible
+        // This helps the UITests reliably detect server errors (some site CSS hides summaries).
+        (function(){
+            function ensureVisible() {
+                try {
+                    var el = document.querySelector('.form-info');
+                    if (!el) return;
+                    var txt = (el.textContent || '').trim();
+                    if (txt.length > 0) {
+                        // Remove common hiding styles
+                        el.style.display = 'block';
+                        el.style.visibility = 'visible';
+                        el.style.opacity = '1';
+                        el.style.height = 'auto';
+                        el.style.overflow = 'visible';
+                    }
+                } catch (e) { console.debug('ensureVisible error', e); }
+            }
+
+            // Run after load and also observe changes (server may inject content).
+            document.addEventListener('DOMContentLoaded', ensureVisible);
+            var observerTarget = document.querySelector('.form-info');
+            if (observerTarget) {
+                try {
+                    var mo = new MutationObserver(function(m){ ensureVisible(); });
+                    mo.observe(observerTarget, { childList: true, subtree: true, characterData: true });
+                } catch (e) { }
+            }
+            // Also check after form submit (some client scripts replace content)
+            var form = document.getElementById('form-1');
+            if (form) form.addEventListener('submit', function(){ setTimeout(ensureVisible, 200); });
+        })();
+    </script>
+
+    <script>
+        // Debug: log entered form values to browser console when the form is submitted.
+        // Passwords are masked by default for safety. To log raw passwords, uncomment the commented console.log line below.
+        (function () {
+            var form = document.getElementById('form-1');
+            if (!form) return;
+
+            form.addEventListener('submit', function (e) {
+                try {
+                    var name = document.querySelector('#form-1 #Name')?.value || '';
+                    var username = document.querySelector('#form-1 #UserName')?.value || '';
+                    var password = document.querySelector('#form-1 #Password')?.value || '';
+                    var passwordConfirm = document.querySelector('#form-1 #PasswordConfirm')?.value || '';
+                    var email = document.querySelector('#form-1 #Email')?.value || '';
+                    var address = document.querySelector('#form-1 #Address')?.value || '';
+                    var phone = document.querySelector('#form-1 #Phone')?.value || '';
+                    var roleInput = document.querySelector('input[name="Role"]');
+                    var role = roleInput ? roleInput.value : '';
+
+                    // Mask passwords to avoid leaking secrets to the console during normal debugging
+                    function mask(s) {
+                        if (!s) return '';
+                        return '*'.repeat(Math.min(6, s.length));
+                    }
+
+                    console.log('Register form values:', {
+                        Name: name,
+                        UserName: username,
+                        Password: mask(password),
+                        PasswordConfirm: mask(passwordConfirm),
+                        Email: email,
+                        Address: address,
+                        Phone: phone,
+                        Role: role
+                    });
+
+                    // If you really need the raw password in the console for debugging, uncomment this line below
+                    // console.log('Raw passwords (debug only):', { Password: password, PasswordConfirm: passwordConfirm });
+                }
+                catch (err) {
+                    console.error('Error logging form values', err);
+                }
+                // Let the form continue submitting normally
+            });
+        })();
+    </script>
+</body>
+
+</html>
